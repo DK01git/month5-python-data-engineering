@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# pytest cache
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Notebooks (optional - remove this line if you want to commit notebooks)
+*.ipynb
+
+# OS files
+.DS_Store
+Thumbs.db
